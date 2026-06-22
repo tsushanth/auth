@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.191.1](https://github.com/supabase/auth/compare/v2.191.0...v2.191.1) (2026-06-22)
+
+
+### Bug Fixes
+
+* **tests:** rely on error codes for hooks tests to work across PG backends ([ee91c5f](https://github.com/supabase/auth/commit/ee91c5fd31ce3fd6721cb40ae1795ba702b8c9b8))
+
 ## [2.191.0](https://github.com/supabase/auth/compare/v2.190.0...v2.191.0) (2026-06-17)
 
 
